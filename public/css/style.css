@@ -376,8 +376,11 @@ a img.aligncenter {
 }
 
 .header_style_01 .navbar-brand {
-    padding: 2px 15px 0 15px;
-}
+    display: flex;
+    align-items: center; /* vertically center */
+    padding:0px 15px;
+    max-height:50px; /* keeps logo height consistent */
+    transition: transform 0.3s ease, filter 0.3s ease; /* smooth hover effects */}
 
 .header_style_01 .navbar-default .navbar-nav > li > a {
     border-radius: 0;
@@ -387,6 +390,19 @@ a img.aligncenter {
     font-weight: 400;
     text-transform: capitalize;
     background-color: transparent;
+}
+.header_style_01 .navbar-brand img {
+    max-height: 50px; /* scale logo properly */
+    width: auto;
+    display: block;
+    transition: transform 0.3s ease;
+
+}
+
+/* Hover effect */
+.header_style_01 .navbar-brand:hover img {
+    transform: scale(1.05); /* slightly enlarge on hover */
+    filter: brightness(1.1); /* subtle brightness change */
 }
 
 .header_style_01 .navbar-default .navbar-nav > li a {
@@ -732,7 +748,8 @@ li.social-links a {
     margin: auto;
     display: block;
     text-align: center;
-    width: 100%;
+    width: auto;
+    max-height: 40px;
     opacity: 0.3;
 }
 
@@ -1832,7 +1849,7 @@ select.mobile-device {
     font-weight: 400;
     font-size: 20px;
     text-transform: capitalize;
-    line-height: !important;
+    line-height: 1 !important;
 }
 
 .footer {
@@ -2067,7 +2084,7 @@ select.mobile-device {
     color: #999 !important;
     margin: 0 !important;
     padding: 0 !important;
-    line-height: 1 !important:
+    line-height: 1 !important;
 }
 
 .stat-wrap p {
@@ -2076,7 +2093,7 @@ select.mobile-device {
     margin: 0;
     font-weight: 300;
     padding: 4px 0 0;
-    line-height: 1 !important:
+    line-height: 1 !important;
 }
 
 #preloader {
@@ -2089,11 +2106,11 @@ select.mobile-device {
     background: #fff;
     z-index: 11000;
     position: fixed;
-    display: block
+    display: block;
 }
 
 .preloader {
-
+    /* Add preloader styles here if needed */
 }
 
 /*------------------------------------------------------------------

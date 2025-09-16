@@ -52,8 +52,8 @@
         <div class="header-top wow fadeIn">
             <div class="container">
                 <a class="navbar-brand" href="{{ url('/') }}"><img
-                        src="{{ config('app.url') . 'storage/' . $settings["logo"] }}"
-                        alt="logo image "></a>
+                        src="{{ asset('images/logo.png') }}" alt="Logo" class="navbar-logo">
+                      </a>
                 <div class="right-header">
                     <div class="header-info">
                         <div class="info-inner">
@@ -62,12 +62,10 @@
                                     href="tel:{{ $settings["phone"] ?? '123 123 123' }}">{{ $settings["phone"] ?? '123 123 123' }}</a></span>
                         </div>
                         <div class="info-inner">
-                            <span class="icontop"><i class="fa fa-envelope" aria-hidden="true"></i></span>
                             <span class="iconcont"><a data-scroll
                                     href="mailto:{{ $settings["email"] ?? 'tauseed@test.com' }}">{{ $settings["email"] ?? 'tauseed@test.com' }}</a></span>
                         </div>
                         <div class="info-inner">
-                            <span class="icontop"><i class="fa fa-clock-o" aria-hidden="true"></i></span>
                             <span class="iconcont"><a data-scroll href="#">Daily:
                                     {{ $settings["working_horse"] ?? '7:00 AM - 8:00 PM' }}</a></span>
                         </div>
